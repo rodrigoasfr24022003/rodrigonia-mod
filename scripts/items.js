@@ -1,4 +1,5 @@
 let arderite = extend(Item, "arderite", {})
+let blue_essence = extend(Item, "blue-essence", {})
 let caballoy = extend(Item, "caballoy", {})
 let diamond = extend(Item, "diamond", {})
 let electrum = extend(Item, "electrum", {})
@@ -9,6 +10,7 @@ let fragsteel = extend(Item, "fragsteel", {})
 let fringeite = extend(Item, "fringeite", {})
 let germanium = extend(Item, "germanium", {})
 let gold = extend(Item, "gold", {})
+let green_essence = extend(Item, "green-essence", {})
 let hexorium = extend(Item, "hexorium", {})
 let imperium = extend(Item, "imperium", {})
 let invar = extend(Item, "invar", {})
@@ -25,6 +27,7 @@ let platinum = extend(Item, "platinum", {})
 let pyroberyl = extend(Item, "pyroberyl", {})
 let raw_hexorium = extend(Item, "raw-hexorium", {})
 let raw_sothasium = extend(Item, "raw-sothasium", {})
+let red_essence = extend(Item, "red-essence", {})
 let redstone = extend(Item, "redstone", {})
 let rodrigonium = extend(Item, "rodrigonium", {})
 let rodsand = extend(Item, "rodsand", {})
@@ -36,6 +39,7 @@ let tritanium = extend(Item, "tritanium", {})
 
 module.exports = {
   arderite: arderite,
+  blue_essence: blue_essence,
   caballoy: caballoy,
   diamond: diamond,
   electrum: electrum,
@@ -46,6 +50,7 @@ module.exports = {
   fringeite: fringeite,
   germanium: germanium,
   gold: gold,
+  green_essence: green_essence,
   hexorium: hexorium,
   imperium: imperium,
   invar: invar,
@@ -63,6 +68,7 @@ module.exports = {
   raw_hexorium: raw_hexorium,
   raw_sothasium: raw_sothasium,
   redstone: redstone,
+  red_essence: red_essence,
   rodrigonium: rodrigonium,
   rodsand: rodsand,
   saturnium: saturnium,

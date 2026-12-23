@@ -1,0 +1,40 @@
+name: R1 Infuser
+type: Reconstructor
+description: Uses red essence to R1-ify units. Functionality TBD.
+health: 300
+size: 3
+hasPower: true
+payloadSpeed: 6
+consumes: {
+  power: 3
+  items: [
+    steel/100
+    red-essence/100
+  ]
+}
+constructTime: 1200
+upgrades: [
+  /*
+  [
+    sculker
+    warden
+  ]
+  */
+]
+capacities:[
+    100
+    100
+]
+requirements: [
+  steel/300
+  red-essence/300
+]
+category: units
+research: {
+  parent: basic-ground-factory
+  planet: rodrigonia
+}
+researchCost: [
+  steel/900
+  red-essence/900
+]

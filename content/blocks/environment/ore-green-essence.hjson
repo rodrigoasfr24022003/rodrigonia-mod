@@ -1,0 +1,7 @@
+type: OreBlock
+name: Green Essence
+itemDrop: green-essence
+variants: 2
+tier: 1
+mapColor: ccffcc
+useColor: true

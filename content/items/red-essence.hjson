@@ -1,0 +1,10 @@
+hardness: 1
+cost: 1
+color: "ffcccc"
+healthScaling: 1
+alwaysUnlocked: true
+name: Red Essence
+description: Essence of red variants.
+shownPlanets: [
+  rodrigonia
+]

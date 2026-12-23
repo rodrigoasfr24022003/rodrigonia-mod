@@ -1,6 +1,6 @@
 name: Basic Ground Factory
 type: UnitFactory
-description: Uses resources to construct basic, low tier air units.
+description: Uses resources to construct basic, low tier ground units.
 health: 450
 size: 3
 hasPower: true

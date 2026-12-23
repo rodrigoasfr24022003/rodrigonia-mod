@@ -1,0 +1,10 @@
+hardness: 1
+cost: 1
+color: "ccffcc"
+healthScaling: 1
+alwaysUnlocked: true
+name: Blue Essence
+description: Essence of blue variants.
+shownPlanets: [
+  rodrigonia
+]

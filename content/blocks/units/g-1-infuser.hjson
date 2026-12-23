@@ -1,0 +1,40 @@
+name: G1 Infuser
+type: Reconstructor
+description: Uses green essence to G1-ify units. Functionality TBD.
+health: 400
+size: 3
+hasPower: true
+payloadSpeed: 4
+consumes: {
+  power: 2
+  items: [
+    steel/100
+    green-essence/100
+  ]
+}
+constructTime: 1200
+upgrades: [
+  /*
+  [
+    sculker
+    warden
+  ]
+  */
+]
+capacities:[
+    100
+    100
+]
+requirements: [
+  steel/300
+  green-essence/300
+]
+category: units
+research: {
+  parent: basic-ground-factory
+  planet: rodrigonia
+}
+researchCost: [
+  steel/900
+  green-essence/900
+]

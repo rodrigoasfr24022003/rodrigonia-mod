@@ -1,0 +1,7 @@
+type: OreBlock
+name: Red Essence
+itemDrop: red-essence
+variants: 2
+tier: 1
+mapColor: ffcccc
+useColor: true

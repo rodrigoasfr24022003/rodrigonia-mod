@@ -1,0 +1,7 @@
+type: OreBlock
+name: Blue Essence
+itemDrop: blue-essence
+variants: 2
+tier: 1
+mapColor: ccccff
+useColor: true

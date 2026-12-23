@@ -1,0 +1,40 @@
+name: Advanced Air Reconstuctor
+type: Reconstructor
+description: Uses resources and units to construct Valkyries.
+health: 2250
+size: 7
+hasPower: true
+payloadSpeed: 4
+consumes: {
+  power: 8
+  items: [
+    diamond/30
+    electrum/90
+    invar/270
+  ]
+}
+constructTime: 2400
+upgrades: [
+  [
+    gunner
+    valkyrie
+  ]
+]
+capacities:[
+    30
+    90
+    270
+]
+requirements: [
+  invar/800
+  electrum/200
+]
+category: units
+research: {
+  parent: advanced-air-reconstructor-valkyrie
+  planet: rodrigonia
+}
+researchCost: [
+  invar/1600
+  electrum/400
+]

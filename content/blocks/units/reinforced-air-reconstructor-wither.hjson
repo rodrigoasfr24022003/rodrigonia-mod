@@ -12,7 +12,7 @@ consumes: {
     gold/60
   ]
 }
-constructTtime: 2400
+constructTime: 2400
 upgrades: [
   [
     phantom
