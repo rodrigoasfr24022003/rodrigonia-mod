@@ -1,5 +1,5 @@
 name: (2-3)-Gun
-description: Shoots enemies with iron or invar.
+description: Shoots enemies with iron, invar or steel.
 type: ItemTurret
 health: 2250
 size: 3

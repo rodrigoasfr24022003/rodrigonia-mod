@@ -1,6 +1,6 @@
 type: Liquid
 name: Hydrogen
-description: Flammable. It is what cause the Hindenburg to blow up.
+description: Flammable. It is what caused the Hindenburg to blow up.
 color: "ffffff"
 flammability: 1
 explosiveness: 1
