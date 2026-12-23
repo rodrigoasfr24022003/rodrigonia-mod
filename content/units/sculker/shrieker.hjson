@@ -137,5 +137,5 @@ research: {
 }
 researchCost: [
   steel/100
-  diamnond/500
+  diamond/500
 ]
