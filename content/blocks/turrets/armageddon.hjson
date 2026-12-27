@@ -23,7 +23,7 @@ ammoTypes: {
     type: BasicBulletType
     speed: 5
     damage: 100
-    lifetime: 10
+    lifetime: 20
     width: 36
     height: 36
     splashDamage: 100
@@ -40,7 +40,7 @@ ammoTypes: {
     trailColor: "8000ff"
     fragBullet: {
       speed: 10
-      lifetime: 15
+      lifetime: 10
       damage: 500
       pierce: true
       width: 12
@@ -58,7 +58,7 @@ ammoTypes: {
     type: BasicBulletType
     speed: 6
     damage: 100
-    lifetime: 10
+    lifetime: 20
     width: 36
     height: 36
     splashDamage: 200
@@ -75,7 +75,7 @@ ammoTypes: {
     trailColor: "ff0033"
     fragBullet: {
       speed: 12
-      lifetime: 15
+      lifetime: 10
       damage: 500
       pierce: true
       width: 12
@@ -93,7 +93,7 @@ ammoTypes: {
     type: BasicBulletType
     speed: 5
     damage: 100
-    lifetime: 10
+    lifetime: 20
     width: 36
     height: 36
     splashDamage: 100
@@ -110,7 +110,7 @@ ammoTypes: {
     trailColor: "00ffff"
     fragBullet: {
       speed: 10
-      lifetime: 15
+      lifetime: 10
       damage: 500
       pierce: true
       width: 12
