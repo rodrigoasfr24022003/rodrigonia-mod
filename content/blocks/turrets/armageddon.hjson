@@ -1,0 +1,147 @@
+name: Armageddon
+description: Calls doom upon enemy units using radioactive materials.
+type: ItemTurret
+health: 2250
+size: 4
+reload: 180
+range: 120
+inaccuracy: 2
+velocityRnd: 0.1
+rotateSpeed: 2.5
+predictTarget: true
+hasLiquids: true
+shoot: {
+  type: ShootBarrel
+  source: ShootPattern
+  shots: 1
+  barrels: [
+      0,0,0
+  ]
+}
+ammoTypes: {
+  letalium: {
+    type: BasicBulletType
+    speed: 5
+    damage: 100
+    lifetime: 10
+    width: 36
+    height: 36
+    splashDamage: 100
+    splashDamageRadius: 30
+    fragBullets: 3
+    fragRandomSpread: 0
+    fragSpread: 120
+    fragVelocityMin: 1
+    fragVelocityMax: 1
+    fragLifeMin: 1
+    fragLifeMax: 1
+    backColor: "8000ff"
+    frontColor: "ffffff"
+    trailColor: "8000ff"
+    fragBullet: {
+      speed: 10
+      lifetime: 15
+      damage: 500
+      pierce: true
+      width: 12
+      height: 24
+      status: blasted
+      statusDuration: 300
+      backColor: "8000ff"
+      frontColor: "ffffff"
+      trailColor: "8000ff"
+      splashDamage: 10000,
+      splashDamageRadius: 120
+    }
+  },
+  imperium: {
+    type: BasicBulletType
+    speed: 6
+    damage: 100
+    lifetime: 10
+    width: 36
+    height: 36
+    splashDamage: 200
+    splashDamageRadius: 30
+    fragBullets: 3
+    fragRandomSpread: 0
+    fragSpread: 120
+    fragVelocityMin: 1
+    fragVelocityMax: 1
+    fragLifeMin: 1
+    fragLifeMax: 1
+    backColor: "ff0033"
+    frontColor: "ffffff"
+    trailColor: "ff0033"
+    fragBullet: {
+      speed: 12
+      lifetime: 15
+      damage: 500
+      pierce: true
+      width: 12
+      height: 24
+      status: blasted
+      statusDuration: 300
+      backColor: "ff0033"
+      frontColor: "ffffff"
+      trailColor: "ff0033"
+      splashDamage: 20000,
+      splashDamageRadius: 120
+    }
+  },
+  saturnium: {
+    type: BasicBulletType
+    speed: 5
+    damage: 100
+    lifetime: 10
+    width: 36
+    height: 36
+    splashDamage: 100
+    splashDamageRadius: 30
+    fragBullets: 5
+    fragRandomSpread: 0
+    fragSpread: 72
+    fragVelocityMin: 1
+    fragVelocityMax: 1
+    fragLifeMin: 1
+    fragLifeMax: 1
+    backColor: "00ffff"
+    frontColor: "ffffff"
+    trailColor: "00ffff"
+    fragBullet: {
+      speed: 10
+      lifetime: 15
+      damage: 500
+      pierce: true
+      width: 12
+      height: 24
+      status: blasted
+      statusDuration: 300
+      backColor: "00ffff"
+      frontColor: "ffffff"
+      trailColor: "00ffff"
+      splashDamage: 10000,
+      splashDamageRadius: 120
+    }
+  }
+}
+shootCone: 361
+consumes: {
+    coolant: {
+        amount: 0.1
+    }
+}
+coolantMultiplier: 0.5
+requirements: [
+  rodrigonium/300,
+  saturnium/300,
+  imperium/1500
+]
+maxAmmo: 30
+liquidCapacity: 100
+shootSound: shoot
+category: turret
+research: {
+  parent: nuker
+  planet: rodrigonia
+}

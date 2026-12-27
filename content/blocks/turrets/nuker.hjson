@@ -19,7 +19,7 @@ ammoTypes: {
     lifetime: 360
     homingPower: 0.01,
     homingRange: 300,
-    backColor: "8000ff",
+    backColor: "8000ff"
     frontColor: "ffffff"
     trailColor: "8000ff"
     trailWidth: 6
@@ -35,9 +35,25 @@ ammoTypes: {
     lifetime: 360
     homingPower: 0.01,
     homingRange: 300,
-    backColor: "ff0033",
+    backColor: "ff0033"
     frontColor: "ffffff"
     trailColor: "ff0033"
+    trailWidth: 6
+    trailLength: 12
+    trailChance: 1
+  },
+  saturnium: {
+    type: MissileBulletType
+    speed: 1
+    damage: 100
+    splashDamage: 30000
+    splashDamageRadius: 120
+    lifetime: 360
+    homingPower: 0.01,
+    homingRange: 300,
+    backColor: "00ffff"
+    frontColor: "ffffff"
+    trailColor: "00ffff"
     trailWidth: 6
     trailLength: 12
     trailChance: 1
